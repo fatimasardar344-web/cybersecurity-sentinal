@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Cyber se.069a21d7\\x64\\Debug\\Cyber security sentinal.obj",
+            "outputs": [
+                "Cyber se.069a21d7\\x64\\Debug\\Cyber security sentinal.cpp.obj.dt.module.json",
+                "Cyber se.069a21d7\\x64\\Debug\\Cyber security sentinal.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

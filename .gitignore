@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/Cyber security sentinal/x64/Debug
+/Cyber security sentinal/.vs/Cyber security sentinal.slnx
