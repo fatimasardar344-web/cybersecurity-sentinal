@@ -140,11 +140,17 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\LinkedList.cpp" />
+    <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\BST.cpp" />
+    <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.cpp" />
     <ClCompile Include="Cyber security sentinal.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\LinkedList.h" />
     <ClInclude Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\Packet.h" />
+    <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\BST.h" />
+    <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Device.h" />
+    <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.h" />
+    <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Packet.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\network_traffic.csv" />
