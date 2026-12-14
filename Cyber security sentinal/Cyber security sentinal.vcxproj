@@ -21,7 +21,7 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{069a21d7-9a80-4641-bef5-4a8536d9f70e}</ProjectGuid>
+    <ProjectGuid>{069A21D7-9A80-4641-BEF5-4A8536D9F70E}</ProjectGuid>
     <RootNamespace>Cybersecuritysentinal</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
@@ -111,6 +111,7 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\User\Downloads\Member2_Network_Analysis\Member2_Network_Analysis;C:\Users\User\Downloads\Member3_Threat_Detection %281%29\Member3_Threat_Detection;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -142,6 +143,11 @@
     <ClCompile Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\LinkedList.cpp" />
     <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\BST.cpp" />
     <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.cpp" />
+    <ClCompile Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.cpp" />
+    <ClCompile Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatEngine.cpp" />
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\AlertManager.cpp" />
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp" />
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\MaxHeap.cpp" />
     <ClCompile Include="Cyber security sentinal.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -151,6 +157,12 @@
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Packet.h" />
     <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.h" />
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatEngine.h" />
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatRecord.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Alert.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\AlertManager.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\MaxHeap.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\network_traffic.csv" />
