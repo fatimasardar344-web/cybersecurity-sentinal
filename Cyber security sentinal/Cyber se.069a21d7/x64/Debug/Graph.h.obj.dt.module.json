@@ -5,8 +5,8 @@
         {
             "primary-output": "Cyber se.069a21d7\\x64\\Debug\\Graph.obj",
             "outputs": [
-                "Cyber se.069a21d7\\x64\\Debug\\Graph.cpp.obj.dt.module.json",
-                "Cyber se.069a21d7\\x64\\Debug\\Graph.cpp.obj.dt.d.json"
+                "Cyber se.069a21d7\\x64\\Debug\\Graph.h.obj.dt.module.json",
+                "Cyber se.069a21d7\\x64\\Debug\\Graph.h.obj.dt.d.json"
             ],
             "requires": []
         }

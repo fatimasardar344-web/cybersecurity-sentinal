@@ -146,11 +146,11 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\LinkedList.h" />
-    <ClInclude Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\Packet.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\BST.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Device.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Packet.h" />
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\network_traffic.csv" />

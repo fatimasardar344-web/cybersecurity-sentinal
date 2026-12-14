@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Cyber security sentinal.vcxproj" />
+  <Project Path="Cyber security sentinal.vcxproj" Id="069a21d7-9a80-4641-bef5-4a8536d9f70e" />
 </Solution>
