@@ -21,7 +21,7 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{069a21d7-9a80-4641-bef5-4a8536d9f70e}</ProjectGuid>
+    <ProjectGuid>{C14E448B-823E-335A-DD9F-900DB366FE9F}</ProjectGuid>
     <RootNamespace>Cybersecuritysentinal</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
@@ -108,13 +108,16 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);CYBERSENTINEL_USE_SFML</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\User\Downloads\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic;C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\include;C:\Users\User\Downloads\Member2_Network_Analysis\Member2_Network_Analysis;C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI;C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2;C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\include\SFML;C:\Users\User\Downloads\Member3_Threat_Detection (1)\Member3_Threat_Detection;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>sfml-graphics-d.lib;sfml-window-d.lib;sfml-system-d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
@@ -126,13 +129,15 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions);CYBERSENTINEL_USE_SFML</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\User\Downloads\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic;C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\include;C:\Users\User\Downloads\Member2_Network_Analysis\Member2_Network_Analysis;C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI;C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2;C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\include\SFML;C:\Users\User\Downloads\Member3_Threat_Detection (1)\Member3_Threat_Detection;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>C:\Users\User\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
@@ -142,6 +147,11 @@
     <ClCompile Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\LinkedList.cpp" />
     <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\BST.cpp" />
     <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.cpp" />
+    <ClCompile Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.cpp" />
+    <ClCompile Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatEngine.cpp" />
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\AlertManager.cpp" />
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp" />
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\MaxHeap.cpp" />
     <ClCompile Include="Cyber security sentinal.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -151,6 +161,13 @@
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Device.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.h" />
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Packet.h" />
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.h" />
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatEngine.h" />
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatRecord.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Alert.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\AlertManager.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.h" />
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\MaxHeap.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\network_traffic.csv" />

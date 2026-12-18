@@ -1,0 +1,11 @@
+﻿  Dashboard.cpp
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(196,67): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(199,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(205,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(208,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(278,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(344,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\User\Downloads\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp(397,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  Cyber security sentinal.cpp
+  Generating Code...
+  Cyber security sentinal.vcxproj -> C:\Users\User\Downloads\DS cyber\Cyber security sentinal\x64\Debug\Cyber security sentinal.exe

@@ -27,6 +27,21 @@
     <ClCompile Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Graph.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\AlertManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\MaxHeap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\Member1_Network_Traffic_Files (1)\Member1_Network_Traffic\LinkedList.h">
@@ -45,6 +60,27 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="..\..\Member2_Network_Analysis\Member2_Network_Analysis\Packet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatAVL.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatEngine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member3_Threat_Detection (1)\Member3_Threat_Detection\ThreatRecord.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Alert.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\AlertManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\Dashboard.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Member4_Security_Alerts_GUI\Member4_Security_Alerts_GUI\MaxHeap.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

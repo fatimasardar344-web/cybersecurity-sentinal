@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\user\\downloads\\member3_threat_detection (1)\\member3_threat_detection\\threatengine.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\user\\downloads\\member2_network_analysis\\member2_network_analysis\\packet.h",
+            "c:\\users\\user\\downloads\\member3_threat_detection (1)\\member3_threat_detection\\threatavl.h",
+            "c:\\users\\user\\downloads\\member3_threat_detection (1)\\member3_threat_detection\\threatrecord.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

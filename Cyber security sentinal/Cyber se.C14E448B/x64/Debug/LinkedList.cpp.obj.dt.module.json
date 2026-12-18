@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Cyber se.C14E448B\\x64\\Debug\\LinkedList.obj",
+            "outputs": [
+                "Cyber se.C14E448B\\x64\\Debug\\LinkedList.cpp.obj.dt.module.json",
+                "Cyber se.C14E448B\\x64\\Debug\\LinkedList.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

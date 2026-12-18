@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\user\\downloads\\member4_security_alerts_gui\\member4_security_alerts_gui\\dashboard.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\user\\downloads\\member4_security_alerts_gui\\member4_security_alerts_gui\\alertmanager.h",
+            "c:\\users\\user\\downloads\\member4_security_alerts_gui\\member4_security_alerts_gui\\alert.h",
+            "c:\\users\\user\\downloads\\member4_security_alerts_gui\\member4_security_alerts_gui\\maxheap.h",
+            "c:\\users\\user\\downloads\\member3_threat_detection (1)\\member3_threat_detection\\threatrecord.h",
+            "c:\\users\\user\\downloads\\member1_network_traffic_files (1)\\member1_network_traffic\\linkedlist.h",
+            "c:\\users\\user\\downloads\\member1_network_traffic_files (1)\\member1_network_traffic\\packet.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
